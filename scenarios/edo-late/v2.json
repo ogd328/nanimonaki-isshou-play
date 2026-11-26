@@ -1,0 +1,2645 @@
+{
+  "id": "edo-late",
+  "version": "v2",
+  "title": "名もなき一生",
+  "description": "江戸後期（1790〜1830年生まれ）の、名もなき普通の一人の一生を描くシナリオ。史実を下敷きにした出来事（historical: true）を含むが、個人の一生で各年に何が起きるか、誰がどう亡くなるかは創作・演出である。",
+  "birthYearRange": [
+    1790,
+    1830
+  ],
+  "gaugeOrder": [
+    "body",
+    "wealth",
+    "bond",
+    "mind"
+  ],
+  "lifespan": {
+    "min": 60,
+    "max": 80
+  },
+  "humbleMaxGap": 20,
+  "mortality": {
+    "minAge": 8,
+    "bands": [
+      {
+        "fromAge": 8,
+        "toAge": 14,
+        "rate": 0.002
+      },
+      {
+        "fromAge": 15,
+        "toAge": 29,
+        "rate": 0.0006
+      },
+      {
+        "fromAge": 30,
+        "toAge": 44,
+        "rate": 0.001
+      },
+      {
+        "fromAge": 45,
+        "toAge": 59,
+        "rate": 0.002
+      }
+    ],
+    "lowBody": {
+      "below": 35,
+      "factor": 2.5
+    }
+  },
+  "originKeys": [
+    "家",
+    "得意",
+    "運"
+  ],
+  "templates": {
+    "originLog": "{year}年（{age}歳）: {land}に、{house}として生まれる。得意は「{talent}」、運は「{fortune}」。",
+    "originHistory": "{land}にて誕生。{house}。",
+    "decisionLog": "{year}年（{age}歳）: 【決断の時】{title} - {text}",
+    "choiceLog": "{year}年（{age}歳）: 【決断】「{choice}」を選んだ。",
+    "eventLog": "{year}年（{age}歳）: 【{title}】{text}",
+    "deathLogs": {
+      "natural": "{year}年（{age}歳）: 天寿を全うし、静かにこの世を去った。享年{age}。",
+      "illness": "{year}年（{age}歳）: 病の床について、そのまま帰らぬ人となった。享年{age}。",
+      "famine": "{year}年（{age}歳）: 飢えの続くなか、静かに息を引き取った。享年{age}。",
+      "epidemic": "{year}年（{age}歳）: 流行り病に倒れ、帰らぬ人となった。享年{age}。",
+      "accident": "{year}年（{age}歳）: 思いがけない災難に遭い、この世を去った。享年{age}。"
+    },
+    "originChronicle": "{birthYear}年、{land}に{house}として生まれる。",
+    "decisionChronicleDefault": "その時々の思いに従って、道を選んだ。",
+    "defaultTitle": "名もなき人"
+  },
+  "lands": [
+    {
+      "id": "kawachi",
+      "name": "河内の村",
+      "description": "大坂の東に広がる、水と土に恵まれた村。綿や菜種を育て、川の恵みと恐さの両方とともに暮らす。",
+      "origins": {
+        "houses": [
+          "木綿を作る百姓の三番目の子",
+          "村の名主の末っ子",
+          "小さな田を借りて耕す家の長子"
+        ],
+        "talents": [
+          "土を読む勘と鍬さばき",
+          "我慢強さと粘り",
+          "手先の器用さ"
+        ],
+        "fortunes": [
+          "水に恵まれた土地",
+          "天気の気まぐれに付き合う巡り合わせ",
+          "ご近所の厚い助け合い"
+        ]
+      },
+      "initialGauges": {
+        "body": 58,
+        "mind": 46,
+        "bond": 42,
+        "wealth": 50
+      }
+    },
+    {
+      "id": "osaka",
+      "name": "大坂の町",
+      "description": "天下の台所と呼ばれる商いの町。堂島の米市場、船場の問屋街、堀川を行き交う舟で、一日中にぎわっている。",
+      "origins": {
+        "houses": [
+          "船場の乾物問屋に勤める手代の子",
+          "堂島の米仲買に仕える者の末っ子",
+          "堀江の船頭の長子"
+        ],
+        "talents": [
+          "算盤と帳面の早さ",
+          "抜け目のない機転",
+          "愛嬌と話し上手"
+        ],
+        "fortunes": [
+          "商いの追い風",
+          "相場の波に揉まれる巡り合わせ",
+          "暖簾の信用"
+        ]
+      },
+      "initialGauges": {
+        "body": 54,
+        "mind": 50,
+        "bond": 44,
+        "wealth": 50
+      }
+    },
+    {
+      "id": "edo",
+      "name": "江戸の町",
+      "description": "将軍のお膝元、八百八町。威勢のいい職人や商人が、長屋の路地で肩を寄せ合って暮らしている。",
+      "origins": {
+        "houses": [
+          "深川の木場で働く人足の長子",
+          "神田の長屋に住む大工の末っ子",
+          "日本橋の魚河岸で働く仲買の三番目の子"
+        ],
+        "talents": [
+          "威勢のいい啖呵と気風",
+          "器用な木工の手",
+          "足腰の強さと身の軽さ"
+        ],
+        "fortunes": [
+          "下町の義理人情",
+          "火事のあとにも立ち上がる粘り",
+          "長屋の固い結束"
+        ]
+      },
+      "initialGauges": {
+        "body": 56,
+        "mind": 46,
+        "bond": 46,
+        "wealth": 48
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "age": 7,
+      "id": "d1_seven",
+      "title": "七つの春",
+      "text": "七つになった。毎日の過ごし方が、少しずつ人によって分かれていく頃合いだ。",
+      "options": [
+        {
+          "id": "d1_learn",
+          "text": "手習い所へ通い、筆と読み書きを教わる",
+          "path": "learn",
+          "effects": {
+            "body": -2,
+            "mind": 8,
+            "wealth": -1
+          },
+          "chronicle": "七つのとき、手習いに通う道を選んだ。"
+        },
+        {
+          "id": "d1_help",
+          "text": "家の手伝いに精を出し、親の仕事を見て覚える",
+          "path": "help",
+          "effects": {
+            "body": 2,
+            "mind": -2,
+            "bond": 1,
+            "wealth": 6
+          },
+          "chronicle": "七つのとき、家の手伝いを日課にしようと決めた。"
+        },
+        {
+          "id": "d1_play",
+          "text": "近所の子らと外を駆け回り、遊びのなかで育つ",
+          "path": "play",
+          "effects": {
+            "body": 8,
+            "mind": -2,
+            "bond": 2,
+            "wealth": -2
+          },
+          "chronicle": "七つのとき、近所の子らと外で遊んで育つ道を選んだ。"
+        }
+      ]
+    },
+    {
+      "age": 15,
+      "id": "d2_fifteen",
+      "title": "十五の分かれ道",
+      "byLand": {
+        "kawachi": {
+          "title": "十五の分かれ道",
+          "text": "十五になった。畑の仕事では、もう一人前の手と見なされる。これから先の暮らしを、どこで立てていくか。",
+          "options": [
+            {
+              "id": "d2_k_labor",
+              "text": "家の田畑に出て、綿や菜種の仕事を一から身につける",
+              "path": "labor",
+              "effects": {
+                "body": 8,
+                "mind": -2,
+                "wealth": -2
+              },
+              "chronicle": "十五のとき、家の田畑に出て働く道を選んだ。"
+            },
+            {
+              "id": "d2_k_trade",
+              "text": "大坂の問屋へ奉公に出て、商いの仕組みを学ぶ",
+              "path": "trade",
+              "effects": {
+                "body": -2,
+                "mind": -2,
+                "wealth": 8
+              },
+              "chronicle": "十五のとき、大坂の問屋へ奉公に出る道を選んだ。"
+            },
+            {
+              "id": "d2_k_learn",
+              "text": "庄屋や寺の師について、読み書きと算術を深く学ぶ",
+              "path": "learn",
+              "effects": {
+                "body": -2,
+                "mind": 8,
+                "wealth": -2
+              },
+              "chronicle": "十五のとき、師について学問を深める道を選んだ。"
+            }
+          ]
+        },
+        "osaka": {
+          "title": "十五の分かれ道",
+          "text": "十五になった。丁稚奉公に出る者もいれば、家の荷を担ぐ者もいる。水の都で、どの道に己の力を預けるか。",
+          "options": [
+            {
+              "id": "d2_o_labor",
+              "text": "堀川の船着きで荷揚げの仲間に入り、体ひとつで稼ぐ",
+              "path": "labor",
+              "effects": {
+                "body": 8,
+                "mind": -2,
+                "wealth": -2
+              },
+              "chronicle": "十五のとき、船着きで体を使って稼ぐ道を選んだ。"
+            },
+            {
+              "id": "d2_o_trade",
+              "text": "店先の小僧になり、帳場の雑用から商いを覚える",
+              "path": "trade",
+              "effects": {
+                "body": -2,
+                "mind": -2,
+                "wealth": 8
+              },
+              "chronicle": "十五のとき、店に入って商いを覚える道を選んだ。"
+            },
+            {
+              "id": "d2_o_learn",
+              "text": "学問や芸ごとの師を訪ね、頭を使う仕事を目指す",
+              "path": "learn",
+              "effects": {
+                "body": -2,
+                "mind": 8,
+                "wealth": -2
+              },
+              "chronicle": "十五のとき、師を訪ねて学びと芸の道を選んだ。"
+            }
+          ]
+        },
+        "edo": {
+          "title": "十五の分かれ道",
+          "text": "十五になった。親の仕事を継ぐ者もいれば、他所の飯を食いに出る者もいる。八百八町で、どの腕を磨くか。",
+          "options": [
+            {
+              "id": "d2_e_labor",
+              "text": "大工や左官の親方に弟子入りし、厳しい修行に耐える",
+              "path": "labor",
+              "effects": {
+                "body": 8,
+                "mind": -2,
+                "wealth": -2
+              },
+              "chronicle": "十五のとき、親方に弟子入りして腕を磨く道を選んだ。"
+            },
+            {
+              "id": "d2_e_trade",
+              "text": "天秤棒を担いで町を売り歩き、客あしらいを覚える",
+              "path": "trade",
+              "effects": {
+                "body": -2,
+                "mind": -2,
+                "wealth": 8
+              },
+              "chronicle": "十五のとき、棒手振りで商いを覚える道を選んだ。"
+            },
+            {
+              "id": "d2_e_learn",
+              "text": "町の師匠について、読み書きや算術、剣術などを磨く",
+              "path": "learn",
+              "effects": {
+                "body": -2,
+                "mind": 8,
+                "wealth": -2
+              },
+              "chronicle": "十五のとき、師匠について学びを磨く道を選んだ。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "age": 22,
+      "id": "d3_twentytwo",
+      "title": "二十二の岐路",
+      "byLand": {
+        "kawachi": {
+          "title": "二十二の岐路",
+          "text": "二十二になった。村では、そろそろ身を固めよと言われる頃だ。家と田畑、そして自分の行く先を、どう定めるか。",
+          "options": [
+            {
+              "id": "d3_k_home",
+              "text": "所帯を持ち、家と田畑を守る暮らしに腰を据える",
+              "path": "home",
+              "effects": {
+                "body": 1,
+                "mind": -2,
+                "bond": 8,
+                "wealth": -1
+              },
+              "chronicle": "二十二のとき、所帯を持って家と田畑を守る道を選んだ。"
+            },
+            {
+              "id": "d3_k_work",
+              "text": "田畑を広げ、綿や菜種の売り買いで稼ぎを増やす",
+              "path": "work",
+              "effects": {
+                "body": 3,
+                "mind": -2,
+                "bond": -1,
+                "wealth": 6
+              },
+              "chronicle": "二十二のとき、田畑を広げて稼ぎに励む道を選んだ。"
+            },
+            {
+              "id": "d3_k_roam",
+              "text": "伊勢参りの旅に出て、見知らぬ土地を歩いてみる",
+              "path": "roam",
+              "effects": {
+                "body": 5,
+                "mind": 5,
+                "wealth": -3
+              },
+              "chronicle": "二十二のとき、伊勢参りに出て見聞を広める道を選んだ。"
+            }
+          ]
+        },
+        "osaka": {
+          "title": "二十二の岐路",
+          "text": "二十二になった。手代として店に出入りし、先の見通しも立ち始めた。身を固めるか、稼ぎに走るか、それとも広い世を見に行くか。",
+          "options": [
+            {
+              "id": "d3_o_home",
+              "text": "所帯を持ち、店の近くに落ち着いた暮らしを築く",
+              "path": "home",
+              "effects": {
+                "body": 1,
+                "mind": -2,
+                "bond": 8,
+                "wealth": -1
+              },
+              "chronicle": "二十二のとき、所帯を持って落ち着いた暮らしを築く道を選んだ。"
+            },
+            {
+              "id": "d3_o_work",
+              "text": "夜遅くまで商いに励み、番頭の座を目指す",
+              "path": "work",
+              "effects": {
+                "body": 3,
+                "mind": -2,
+                "bond": -1,
+                "wealth": 6
+              },
+              "chronicle": "二十二のとき、商いに打ち込んで番頭を目指す道を選んだ。"
+            },
+            {
+              "id": "d3_o_roam",
+              "text": "旅に出て、京や伊勢、遠い土地の風に触れる",
+              "path": "roam",
+              "effects": {
+                "body": 5,
+                "mind": 5,
+                "wealth": -3
+              },
+              "chronicle": "二十二のとき、旅に出て遠い土地を見る道を選んだ。"
+            }
+          ]
+        },
+        "edo": {
+          "title": "二十二の岐路",
+          "text": "二十二になった。江戸の水にも慣れ、一人前の口を利けるようになった。誰を相手に、どんな日々を築いていくか。",
+          "options": [
+            {
+              "id": "d3_e_home",
+              "text": "所帯を持ち、長屋で家族の暮らしを築く",
+              "path": "home",
+              "effects": {
+                "body": 1,
+                "mind": -2,
+                "bond": 8,
+                "wealth": -1
+              },
+              "chronicle": "二十二のとき、所帯を持って家族の暮らしを築く道を選んだ。"
+            },
+            {
+              "id": "d3_e_work",
+              "text": "仕事に打ち込み、腕と評判を上げることを優先する",
+              "path": "work",
+              "effects": {
+                "body": 3,
+                "mind": -2,
+                "bond": -1,
+                "wealth": 6
+              },
+              "chronicle": "二十二のとき、仕事に打ち込んで評判を上げる道を選んだ。"
+            },
+            {
+              "id": "d3_e_roam",
+              "text": "身軽なうちに東海道を上り、諸国を見て歩く",
+              "path": "roam",
+              "effects": {
+                "body": 5,
+                "mind": 5,
+                "wealth": -3
+              },
+              "chronicle": "二十二のとき、諸国を見て歩く旅を選んだ。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "age": 30,
+      "id": "d4_thirty",
+      "title": "三十の坂",
+      "text": "三十の坂を越える頃、稼業も暮らしも、おおよその形が見えてくる。ここから先、何を軸に据えるか。",
+      "options": [
+        {
+          "id": "d4_own",
+          "text": "思い切って自分の持ち場を構え、一国一城の主を目指す",
+          "path": "own",
+          "effects": {
+            "body": -2,
+            "mind": -2,
+            "bond": -2,
+            "wealth": 8
+          },
+          "chronicle": "三十のとき、自分の持ち場を構えようと決めた。"
+        },
+        {
+          "id": "d4_mutual",
+          "text": "近所や仲間と組んで、助け合いの輪をつくる",
+          "path": "mutual",
+          "effects": {
+            "body": -2,
+            "mind": -2,
+            "bond": 8,
+            "wealth": 1
+          },
+          "chronicle": "三十のとき、仲間と助け合う道を選んだ。"
+        },
+        {
+          "id": "d4_skill",
+          "text": "ひとつの技や学びを極めることに打ち込む",
+          "path": "skill",
+          "effects": {
+            "body": 3,
+            "mind": 6,
+            "bond": -2,
+            "wealth": -2
+          },
+          "chronicle": "三十のとき、ひとつの技を極めようと心に決めた。"
+        }
+      ]
+    },
+    {
+      "age": 40,
+      "id": "d5_forty",
+      "title": "四十の厄",
+      "text": "四十の声を聞くと、体のあちこちが物を言い始める。世間では厄年という。さて、この年をどう過ごすか。",
+      "options": [
+        {
+          "id": "d5_pray",
+          "text": "神仏に手を合わせ、厄払いに心を尽くす",
+          "path": "pray",
+          "effects": {
+            "body": -1,
+            "mind": 8,
+            "wealth": -2
+          },
+          "chronicle": "四十の厄年は、神仏に手を合わせて心を整えるよう努めた。"
+        },
+        {
+          "id": "d5_rest",
+          "text": "無理を控え、体を休めて養生に努める",
+          "path": "rest",
+          "effects": {
+            "body": 8,
+            "mind": -2,
+            "bond": -1,
+            "wealth": -2
+          },
+          "chronicle": "四十の厄年は、無理を控えて体をいたわるよう心がけた。"
+        },
+        {
+          "id": "d5_save",
+          "text": "万一に備え、倹約して蓄えを増やす",
+          "path": "save",
+          "effects": {
+            "body": -2,
+            "mind": -2,
+            "wealth": 8
+          },
+          "chronicle": "四十の厄年は、倹約して万一に備えるよう努めた。"
+        }
+      ]
+    },
+    {
+      "age": 50,
+      "id": "d6_fifty",
+      "title": "五十の峠",
+      "text": "五十を過ぎ、働き盛りも峠にさしかかった。手に残ったものを、これから誰に、何に注ぐか。",
+      "options": [
+        {
+          "id": "d6_teach",
+          "text": "若い者に、仕事や暮らしの知恵を伝える",
+          "path": "teach",
+          "effects": {
+            "body": -2,
+            "mind": 1,
+            "bond": 8,
+            "wealth": -2
+          },
+          "chronicle": "五十のとき、若い者に自分の知恵を伝えようと努めた。"
+        },
+        {
+          "id": "d6_hobby",
+          "text": "仕事の合間に、好きな楽しみの時間を持つ",
+          "path": "hobby",
+          "effects": {
+            "body": -1,
+            "mind": 8,
+            "wealth": -2
+          },
+          "chronicle": "五十のとき、好きな楽しみを暮らしに取り戻そうとした。"
+        },
+        {
+          "id": "d6_toil",
+          "text": "もうひと踏ん張りと、稼ぎの手を緩めない",
+          "path": "toil",
+          "effects": {
+            "body": -4,
+            "mind": -2,
+            "bond": -2,
+            "wealth": 8
+          },
+          "chronicle": "五十のとき、なお稼ぎの手を緩めず働こうと決めた。"
+        }
+      ]
+    },
+    {
+      "age": 58,
+      "id": "d7_fiftyeight",
+      "title": "夕暮れの身の振り方",
+      "text": "髪に白いものが増え、日の暮れが早くなった。残る日々を、どう使うか。",
+      "options": [
+        {
+          "id": "d7_health",
+          "text": "日々の養生と早起きを心がけ、体をいたわる",
+          "path": "health",
+          "effects": {
+            "body": 8,
+            "mind": -2,
+            "bond": -1,
+            "wealth": -2
+          },
+          "chronicle": "五十八のとき、日々の養生と早起きを心がけようと決めた。"
+        },
+        {
+          "id": "d7_work",
+          "text": "身についた技を頼りに、なお仕事を続ける",
+          "path": "work",
+          "effects": {
+            "body": -2,
+            "mind": -2,
+            "bond": -1,
+            "wealth": 8
+          },
+          "chronicle": "五十八のとき、身についた技を頼りに働き続けようと決めた。"
+        },
+        {
+          "id": "d7_charity",
+          "text": "蓄えの一部を分け、困っている人の助けや普請に回す",
+          "path": "charity",
+          "effects": {
+            "body": -2,
+            "mind": 1,
+            "bond": 8,
+            "wealth": -3
+          },
+          "chronicle": "五十八のとき、持てるものを人のために分けようと決めた。"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "hist_teidai",
+      "historical": true,
+      "year": 1793,
+      "place": "all",
+      "title": "改革のゆるみ",
+      "text": "倹約と取り締まりに明け暮れた偉い人が職を退いたと伝わり、世間にほっと息をつくような空気が流れる。",
+      "effects": {
+        "mind": 1
+      }
+    },
+    {
+      "id": "hist_heiin_fire",
+      "historical": true,
+      "year": 1806,
+      "place": [
+        "edo"
+      ],
+      "title": "丙寅の大火",
+      "text": "春の強い風にあおられて火が広がり、江戸の町は広く焼けた。焼け出された人々が寺や空き地に身を寄せ、炊き出しの湯気があちこちに立つ。",
+      "effects": {
+        "bond": 1,
+        "wealth": -1
+      },
+      "rumorText": "江戸で大きな火事があり、町の広い範囲が焼けたという報せが届く。"
+    },
+    {
+      "id": "hist_bunka",
+      "historical": true,
+      "year": 1814,
+      "place": "all",
+      "title": "文化文政の賑わい",
+      "text": "浮世絵や読本、芝居の評判が諸国に広まり、世間が華やぐ。暮らしにも、ほんの少しの余裕が生まれる。",
+      "effects": {
+        "mind": 1,
+        "wealth": 1
+      }
+    },
+    {
+      "id": "hist_edo_fire",
+      "historical": true,
+      "year": 1829,
+      "place": [
+        "edo"
+      ],
+      "title": "己丑の大火",
+      "text": "春の強い風のなか、町の広い範囲が焼け、多くの家が焼け出された。やがて普請の槌音が響き、焼け跡に新しい家が建ちはじめる。",
+      "effects": {
+        "bond": 1,
+        "wealth": -1
+      },
+      "rumorText": "江戸で大きな火事があり、多くの家が焼けたという報せが届く。"
+    },
+    {
+      "id": "hist_kyoto_quake",
+      "historical": true,
+      "year": 1830,
+      "place": [
+        "kawachi",
+        "osaka"
+      ],
+      "title": "文政の京都の地震",
+      "text": "夏の昼下がり、大地が揺れ、瓦が落ちて人々が戸外へ飛び出す。余震を恐れて、しばらく庭先で夜を明かす家も多かった。",
+      "effects": {
+        "body": -1,
+        "wealth": -1
+      },
+      "rumorText": "京の都で強い地震があり、多くの家が壊れたという報せが届く。"
+    },
+    {
+      "id": "hist_tenpo_1833",
+      "historical": true,
+      "year": 1833,
+      "place": "all",
+      "title": "天保の飢饉のはじまり",
+      "text": "長雨と冷夏で稲が実らず、米の値が跳ね上がる。粥の薄い日が続き、道端に座り込む人の姿が目につきはじめる。",
+      "effects": {
+        "body": -1,
+        "wealth": -1
+      },
+      "deathRisk": 0.006,
+      "deathCause": "famine"
+    },
+    {
+      "id": "hist_tenpo_1836",
+      "historical": true,
+      "year": 1836,
+      "place": "all",
+      "title": "天保の大凶作",
+      "text": "この年も冷たい雨が止まず、実らぬ田に人々は肩を落とす。米を買う銭のない家は、野草や木の根を掘って命をつなぐ。",
+      "effects": {
+        "body": -2,
+        "wealth": -1
+      },
+      "deathRisk": 0.012,
+      "deathCause": "famine"
+    },
+    {
+      "id": "hist_oshio",
+      "historical": true,
+      "year": 1837,
+      "place": [
+        "osaka"
+      ],
+      "title": "大塩平八郎の乱",
+      "text": "大坂で元与力の大塩平八郎が、困窮した人々を救うと掲げて兵を挙げ、市中が騒然となる。火の手が上がる空を、人々は息をのんで見上げた。",
+      "effects": {
+        "mind": -1
+      },
+      "rumorText": "大坂で元与力の大塩平八郎が兵を挙げ、市中が大騒ぎになったという噂が流れる。"
+    },
+    {
+      "id": "hist_tenpo_reform",
+      "historical": true,
+      "year": 1841,
+      "place": "all",
+      "title": "天保の改革",
+      "text": "華美な着物や贅沢な菓子が禁じられ、寄り合いまでが取り締まりの目にさらされる。世間に息苦しさが広がる。",
+      "effects": {
+        "mind": -1,
+        "wealth": -1
+      }
+    },
+    {
+      "id": "hist_shibai",
+      "historical": true,
+      "year": 1842,
+      "place": [
+        "edo"
+      ],
+      "title": "芝居小屋の引っ越し",
+      "text": "芝居小屋が浅草の外れへ移されることになり、役者や裏方の行列が町を抜けていく。見慣れた小屋のない通りは、どこか寂しい。",
+      "effects": {
+        "mind": -1
+      },
+      "rumorText": "江戸で、芝居小屋が町のはずれへ移されたという話が伝わってくる。"
+    },
+    {
+      "id": "hist_kurofune",
+      "historical": true,
+      "year": 1853,
+      "place": [
+        "edo"
+      ],
+      "title": "黒船の来航",
+      "text": "浦賀沖に黒い大きな異国船が現れ、江戸の町は上を下への大騒ぎとなる。瓦版売りの声が、いつもより高く響く。",
+      "effects": {
+        "body": -1,
+        "mind": 2
+      },
+      "rumorText": "浦賀沖に異国の黒船が現れたという瓦版が、遠くの土地にも届く。"
+    },
+    {
+      "id": "hist_nankai",
+      "historical": true,
+      "year": 1854,
+      "place": [
+        "osaka"
+      ],
+      "title": "安政の大地震と津波",
+      "text": "冬の昼、大きな揺れのあと、海から押し寄せた水が川をさかのぼり、舟が橋のたもとまで流される。人々は高いところへ逃れ、幾夜も不安のうちに過ごす。",
+      "effects": {
+        "body": -1,
+        "bond": 1,
+        "wealth": -1
+      },
+      "rumorText": "大坂の海から水が押し寄せ、舟が流されたという報せが届く。"
+    },
+    {
+      "id": "hist_edo_quake",
+      "historical": true,
+      "year": 1855,
+      "place": [
+        "edo"
+      ],
+      "title": "安政の江戸地震",
+      "text": "夜、突き上げるような揺れが町を襲い、家々が崩れ、あちこちで火の手が上がる。朝を迎えた人々は、崩れた家の前で互いの無事を確かめ合った。",
+      "effects": {
+        "bond": 1,
+        "wealth": -1
+      },
+      "rumorText": "江戸で大きな地震があり、多くの家が壊れたという報せが届く。"
+    },
+    {
+      "id": "hist_korori",
+      "historical": true,
+      "year": 1858,
+      "place": "all",
+      "title": "ころりの流行",
+      "text": "「ころり」と呼ばれる恐ろしい流行り病が広がり、昨日まで元気だった人が、夕べには床についている。戸を閉ざし、息をひそめる日々が続く。",
+      "effects": {
+        "body": -2,
+        "mind": -1
+      },
+      "deathRisk": 0.015,
+      "deathCause": "epidemic"
+    },
+    {
+      "id": "hist_sakuradamon",
+      "historical": true,
+      "year": 1860,
+      "place": [
+        "edo"
+      ],
+      "title": "桜田門外の騒ぎ",
+      "text": "雪の朝、お城の門の近くで大老が襲われたという話が、たちまち町を駆け巡る。人々は声をひそめ、井戸端でささやき合う。",
+      "effects": {
+        "mind": -1
+      },
+      "rumorText": "江戸で、雪の朝に大老が襲われたという報せが届く。"
+    },
+    {
+      "id": "hist_hashika",
+      "historical": true,
+      "year": 1862,
+      "place": "all",
+      "title": "はしかの流行",
+      "text": "夏の盛りに、はしかが広がる。軒先には疫病除けの札や赤い絵が貼られ、子も大人も熱にうなされる。",
+      "effects": {
+        "body": -1
+      },
+      "deathRisk": 0.008,
+      "deathCause": "epidemic"
+    },
+    {
+      "id": "hist_uchikowashi",
+      "historical": true,
+      "year": 1866,
+      "place": [
+        "osaka",
+        "edo"
+      ],
+      "title": "米の値と打ちこわし",
+      "text": "米の値が跳ね上がり、買えぬ人々が米屋に押しかける騒ぎが起きる。人々は閉ざされた戸の内で、その喧騒を聞いた。",
+      "effects": {
+        "mind": -1,
+        "wealth": -1
+      },
+      "rumorText": "町場で米屋が襲われる騒ぎがあったという報せが届く。"
+    },
+    {
+      "id": "hist_eejanaika",
+      "historical": true,
+      "year": 1867,
+      "place": "all",
+      "title": "ええじゃないかの熱狂",
+      "text": "空から御札が降ったと人々が沸き立ち、「ええじゃないか」の掛け声とともに、あちこちで踊りの輪が広がる。",
+      "effects": {
+        "mind": 1
+      }
+    },
+    {
+      "id": "hist_meiji",
+      "historical": true,
+      "year": 1868,
+      "place": "all",
+      "title": "元号が明治に",
+      "text": "元号が改まり、世の中がゆっくりと動き出す。老いも若きも、新しい時代の風を肌で感じる。",
+      "effects": {
+        "mind": 1,
+        "wealth": 1
+      }
+    },
+    {
+      "id": "d1_learn_a",
+      "title": "手習い所の朝",
+      "text": "朝いちばんに手習い所へ通い、往来物を声に出して読む。筆の運びを師匠に直されるたび、墨の匂いが濃くなる。",
+      "effects": {
+        "mind": 1
+      },
+      "minAge": 8,
+      "maxAge": 14,
+      "afterDecision": "d1_seven",
+      "path": "learn",
+      "chronicle": "手習い所に通い、読み書きの稽古を重ねた。"
+    },
+    {
+      "id": "d1_learn_b",
+      "title": "算盤の音",
+      "text": "指先で珠をはじく音を覚え、九九を空で言えるようになる。帰り道、つい独りでつぶやいてしまう。",
+      "effects": {
+        "mind": 1,
+        "wealth": 1
+      },
+      "minAge": 8,
+      "maxAge": 14,
+      "afterDecision": "d1_seven",
+      "path": "learn",
+      "chronicle": "幼いころ、算盤の初歩を覚えた。"
+    },
+    {
+      "id": "d1_help_a",
+      "title": "親の手伝い",
+      "text": "荷をひとつ運び、道具を拭き、日が暮れる頃には腕が少しだるい。それでも、親に「助かった」と言われると、胸の奥が温かくなる。",
+      "effects": {
+        "body": 1,
+        "wealth": 1
+      },
+      "minAge": 8,
+      "maxAge": 14,
+      "afterDecision": "d1_seven",
+      "path": "help",
+      "chronicle": "親の仕事を手伝いながら育った。"
+    },
+    {
+      "id": "d1_help_b",
+      "title": "使いの道",
+      "text": "使いを頼まれ、遠くの店まで駆けていく。釣り銭を間違えずに届けると、親が無言で頭をなでてくれた。",
+      "effects": {
+        "bond": 1,
+        "wealth": 1
+      },
+      "minAge": 8,
+      "maxAge": 14,
+      "afterDecision": "d1_seven",
+      "path": "help",
+      "chronicle": "幼いころから、使いや手伝いに走り回った。"
+    },
+    {
+      "id": "d1_play_a",
+      "title": "川遊び",
+      "text": "近所の子らと川や堀の端で笊を振り、小魚をすくう。着物をずぶ濡れにして帰り、母に叱られても顔がほころぶ。",
+      "effects": {
+        "body": 2
+      },
+      "minAge": 8,
+      "maxAge": 14,
+      "afterDecision": "d1_seven",
+      "path": "play",
+      "chronicle": "近所の子らと川で魚を追い、遊びのなかで育った。"
+    },
+    {
+      "id": "d1_play_b",
+      "title": "凧と独楽",
+      "text": "正月の空に凧を揚げ、独楽の回しくらべで日が暮れる。負けた子が悔し泣きし、勝った子が飴を分けてやった。",
+      "effects": {
+        "body": 2
+      },
+      "minAge": 8,
+      "maxAge": 14,
+      "afterDecision": "d1_seven",
+      "path": "play",
+      "chronicle": "凧や独楽で、日暮れまで遊び回った。"
+    },
+    {
+      "id": "d2_labor_a",
+      "title": "夜明けから日暮れまで",
+      "text": "夜明け前に起き出し、日が落ちるまで体を動かす。夕餉の飯の一粒一粒が、これ以上のご馳走はないと思えるほど旨い。",
+      "effects": {
+        "body": 2
+      },
+      "minAge": 16,
+      "maxAge": 21,
+      "afterDecision": "d2_fifteen",
+      "path": "labor",
+      "chronicle": "夜明けから日暮れまで、体を使って働いた。"
+    },
+    {
+      "id": "d2_labor_b",
+      "title": "兄貴分の叱責",
+      "text": "兄貴分に怒鳴られながら、重い物の持ち方や縄の結び方を体で覚える。悔しさを飲み込む夜が、少しずつ減っていった。",
+      "effects": {
+        "body": 1,
+        "bond": 1
+      },
+      "minAge": 16,
+      "maxAge": 21,
+      "afterDecision": "d2_fifteen",
+      "path": "labor",
+      "chronicle": "兄貴分に鍛えられながら、仕事を体で覚えていった。"
+    },
+    {
+      "id": "d2_trade_a",
+      "title": "帳面付けの手伝い",
+      "text": "帳面付けを任され、桁を間違えて叱られる。次は間違えまいと、算盤の珠をそっと確かめる。",
+      "effects": {
+        "wealth": 2
+      },
+      "minAge": 16,
+      "maxAge": 21,
+      "afterDecision": "d2_fifteen",
+      "path": "trade",
+      "chronicle": "帳面付けを任された。"
+    },
+    {
+      "id": "d2_trade_b",
+      "title": "客あしらい",
+      "text": "客の顔を覚え、値の切り出しにも慣れてくる。まけてほしいと粘る人を、笑顔でかわす術が身についてきた。",
+      "effects": {
+        "bond": 1,
+        "wealth": 1
+      },
+      "minAge": 16,
+      "maxAge": 21,
+      "afterDecision": "d2_fifteen",
+      "path": "trade",
+      "chronicle": "客あしらいを覚え、商いの呼吸をつかんだ。"
+    },
+    {
+      "id": "d2_learn_a",
+      "title": "素読の稽古",
+      "text": "師の前で素読をし、読み違えるたびに扇子の先でそっと示される。声に出すほど、文字が体に染みていく。",
+      "effects": {
+        "mind": 2
+      },
+      "minAge": 16,
+      "maxAge": 21,
+      "afterDecision": "d2_fifteen",
+      "path": "learn",
+      "chronicle": "師の前で素読を重ね、学びを深めた。"
+    },
+    {
+      "id": "d2_learn_b",
+      "title": "夜ごとの書き写し",
+      "text": "借りた書物を、夜ごとに書き写す。灯りの油は惜しいが、筆は止まらない。写し終えた朝、指に墨の染みが残った。",
+      "effects": {
+        "body": -1,
+        "mind": 2
+      },
+      "minAge": 16,
+      "maxAge": 21,
+      "afterDecision": "d2_fifteen",
+      "path": "learn",
+      "chronicle": "借りた書物を夜ごと書き写し、学びを重ねた。"
+    },
+    {
+      "id": "d3_home_a",
+      "title": "家の祝い",
+      "text": "身内が集まって、ささやかな祝いの席を設ける。小さな座敷にそろった顔ぶれが、そのまま暮らしの味方になった。",
+      "effects": {
+        "bond": 2,
+        "wealth": -1
+      },
+      "minAge": 23,
+      "maxAge": 29,
+      "afterDecision": "d3_twentytwo",
+      "path": "home",
+      "chronicle": "家の祝いの席を設け、身近な人々と暮らしを固めた。"
+    },
+    {
+      "id": "d3_home_b",
+      "title": "子の産声",
+      "text": "子が生まれ、泣き声が家に響き渡る。乳の匂いのする日々のなかで、夜泣きにも次第に慣れていった。",
+      "effects": {
+        "body": -1,
+        "bond": 2
+      },
+      "minAge": 23,
+      "maxAge": 29,
+      "afterDecision": "d3_twentytwo",
+      "path": "home",
+      "chronicle": "子を迎え、家の暮らしが賑やかになった。"
+    },
+    {
+      "id": "d3_work_a",
+      "title": "夜なべ仕事",
+      "text": "請け仕事が増え、夜なべも苦にならなくなる。行灯の下で手を動かしていると、時が経つのを忘れた。",
+      "effects": {
+        "body": -1,
+        "wealth": 2
+      },
+      "minAge": 23,
+      "maxAge": 29,
+      "afterDecision": "d3_twentytwo",
+      "path": "work",
+      "chronicle": "仕事に打ち込み、稼ぎを増やしていった。"
+    },
+    {
+      "id": "d3_work_b",
+      "title": "古参の一言",
+      "text": "仕事ぶりを見ていた古参に、すれ違いざま「悪くない」と声をかけられる。たったそれだけの言葉が、何日も胸にある。",
+      "effects": {
+        "mind": 1,
+        "wealth": 1
+      },
+      "minAge": 23,
+      "maxAge": 29,
+      "afterDecision": "d3_twentytwo",
+      "path": "work",
+      "chronicle": "仕事ぶりを認められ、腕に自信を持ちはじめた。"
+    },
+    {
+      "id": "d3_roam_a",
+      "title": "草鞋の紐",
+      "text": "講の仲間に加わり、草鞋の紐を締めて街道を行く。見知らぬ峠、見知らぬ訛りが、足を止めるたびに待っていた。",
+      "effects": {
+        "mind": 2,
+        "wealth": -1
+      },
+      "minAge": 23,
+      "maxAge": 29,
+      "afterDecision": "d3_twentytwo",
+      "path": "roam",
+      "chronicle": "旅に出て、見知らぬ土地の風に触れた。"
+    },
+    {
+      "id": "d3_roam_b",
+      "title": "相部屋の旅人",
+      "text": "旅籠で相部屋になった旅人から、見たこともない土地の話を聞く。夜が更けても、話は尽きなかった。",
+      "effects": {
+        "mind": 1,
+        "bond": 1
+      },
+      "minAge": 23,
+      "maxAge": 29,
+      "afterDecision": "d3_twentytwo",
+      "path": "roam",
+      "chronicle": "旅の宿で、遠い土地の話に耳を傾けた。"
+    },
+    {
+      "id": "d4_own_a",
+      "title": "看板の掛け替え",
+      "text": "店先の看板を、手ずから書き直して掛け替える。足を止めてくれる人が、少しずつ増えていく気がした。",
+      "effects": {
+        "wealth": 2
+      },
+      "minAge": 31,
+      "maxAge": 39,
+      "afterDecision": "d4_thirty",
+      "path": "own",
+      "chronicle": "看板を掛け替え、店先に力を入れた。"
+    },
+    {
+      "id": "d4_own_b",
+      "title": "元手の算段",
+      "text": "借りた元手の利息を数えつつ、一文を惜しんで帳面を睨む。苦しい月の終わりに、辻褄が合った夜は、よく眠れた。",
+      "effects": {
+        "body": -1,
+        "wealth": 2
+      },
+      "minAge": 31,
+      "maxAge": 39,
+      "afterDecision": "d4_thirty",
+      "path": "own",
+      "chronicle": "元手を工面しながら、商いを切り盛りした。"
+    },
+    {
+      "id": "d4_mutual_a",
+      "title": "講の寄り合い",
+      "text": "月に一度の講の寄り合いに顔を出し、積み立ての勘定をみなで確かめ合う。話が脱線して、いつも決まりより長くなる。",
+      "effects": {
+        "bond": 2
+      },
+      "minAge": 31,
+      "maxAge": 39,
+      "afterDecision": "d4_thirty",
+      "path": "mutual",
+      "chronicle": "講の仲間と、助け合いの輪を育てた。"
+    },
+    {
+      "id": "d4_mutual_b",
+      "title": "隣人の頼みごと",
+      "text": "隣の者に頼まれ、荷を運ぶのを手伝う。お礼にもらった漬物が、思いのほか旨かった。",
+      "effects": {
+        "bond": 1,
+        "wealth": 1
+      },
+      "minAge": 31,
+      "maxAge": 39,
+      "afterDecision": "d4_thirty",
+      "path": "mutual",
+      "chronicle": "近所の頼みごとを引き受け、助け合って暮らした。"
+    },
+    {
+      "id": "d4_skill_a",
+      "title": "道具の手入れ",
+      "text": "夜、道具の手入れをしながら、その日の失敗を思い返す。砥石に刃を当てる音だけが、静かな部屋に響く。",
+      "effects": {
+        "mind": 2
+      },
+      "minAge": 31,
+      "maxAge": 39,
+      "afterDecision": "d4_thirty",
+      "path": "skill",
+      "chronicle": "ひとつの技を極めようと、地道に腕を磨いた。"
+    },
+    {
+      "id": "d4_skill_b",
+      "title": "名人の仕事",
+      "text": "遠くの名人の仕事ぶりを見る機会があり、手の運びが目に焼きつく。帰り道、自分の手をじっと見つめた。",
+      "effects": {
+        "mind": 2
+      },
+      "minAge": 31,
+      "maxAge": 39,
+      "afterDecision": "d4_thirty",
+      "path": "skill",
+      "chronicle": "名人の仕事ぶりに触れ、技への思いを深めた。"
+    },
+    {
+      "id": "d5_pray_a",
+      "title": "遠くの社へ",
+      "text": "遠くの神社まで足をのばし、賽銭を投げて手を合わせる。帰り道の足取りが、なぜか軽い。",
+      "effects": {
+        "mind": 2
+      },
+      "minAge": 41,
+      "maxAge": 49,
+      "afterDecision": "d5_forty",
+      "path": "pray",
+      "chronicle": "神社に参り、心を静める日を重ねた。"
+    },
+    {
+      "id": "d5_pray_b",
+      "title": "夜の念仏",
+      "text": "夜、仏壇の前で念仏を唱えるうち、心のざわめきが静まっていく。蝋燭の火が、ゆっくりと揺れた。",
+      "effects": {
+        "mind": 2,
+        "bond": 1
+      },
+      "minAge": 41,
+      "maxAge": 49,
+      "afterDecision": "d5_forty",
+      "path": "pray",
+      "chronicle": "夜ごと手を合わせ、心を整えようと努めた。"
+    },
+    {
+      "id": "d5_rest_a",
+      "title": "湯治の日々",
+      "text": "ひと月ほど暇をもらい、湯治場でゆっくり湯に浸かる。疲れが湯に溶けていくようで、空の青さに気づいた。",
+      "effects": {
+        "body": 2,
+        "wealth": -1
+      },
+      "minAge": 41,
+      "maxAge": 49,
+      "afterDecision": "d5_forty",
+      "path": "rest",
+      "chronicle": "湯治に出かけ、体を休める日を持った。"
+    },
+    {
+      "id": "d5_rest_b",
+      "title": "早寝早起き",
+      "text": "日の出とともに起き、日暮れとともに床に就く。そんな暮らしを続けるうち、肩の荷が少しずつ軽くなる。",
+      "effects": {
+        "body": 2
+      },
+      "minAge": 41,
+      "maxAge": 49,
+      "afterDecision": "d5_forty",
+      "path": "rest",
+      "chronicle": "早寝早起きを守り、体をいたわった。"
+    },
+    {
+      "id": "d5_save_a",
+      "title": "壺の銭",
+      "text": "稼ぎの一部を壺に入れ、蓋をする。壺の重みが増すたびに、胸の底が少し落ち着く。",
+      "effects": {
+        "wealth": 2
+      },
+      "minAge": 41,
+      "maxAge": 49,
+      "afterDecision": "d5_forty",
+      "path": "save",
+      "chronicle": "稼ぎの一部をこつこつと蓄えた。"
+    },
+    {
+      "id": "d5_save_b",
+      "title": "つましい膳",
+      "text": "着物を継ぎはぎして使い、昼の菜をひとつ減らす。ささやかな倹約が、静かに積もっていく。",
+      "effects": {
+        "wealth": 2
+      },
+      "minAge": 41,
+      "maxAge": 49,
+      "afterDecision": "d5_forty",
+      "path": "save",
+      "chronicle": "つましく暮らして、万一に備えた。"
+    },
+    {
+      "id": "d6_teach_a",
+      "title": "手ほどき",
+      "text": "若い者に道具の握り方から教えると、不器用な手つきが昔の自分に重なる。「そうじゃない」と言いかけて、笑ってしまった。",
+      "effects": {
+        "bond": 2
+      },
+      "minAge": 51,
+      "maxAge": 57,
+      "afterDecision": "d6_fifty",
+      "path": "teach",
+      "chronicle": "若い者に仕事の手ほどきをした。"
+    },
+    {
+      "id": "d6_teach_b",
+      "title": "昔語り",
+      "text": "子らを前に、昔の苦労話を語ってやる。目を丸くして聞き入る顔に、自分の若い日が映る。",
+      "effects": {
+        "mind": 1,
+        "bond": 2
+      },
+      "minAge": 51,
+      "maxAge": 57,
+      "afterDecision": "d6_fifty",
+      "path": "teach",
+      "chronicle": "子や若い者に、昔の話を語り伝えた。"
+    },
+    {
+      "id": "d6_hobby_a",
+      "title": "句会",
+      "text": "仲間と句会を開き、季語を持ち寄っては唸る。出来のよい一句に、座が静まり返った。",
+      "effects": {
+        "mind": 2,
+        "bond": 1
+      },
+      "minAge": 51,
+      "maxAge": 57,
+      "afterDecision": "d6_fifty",
+      "path": "hobby",
+      "chronicle": "仲間と句を持ち寄り、楽しみを分かち合った。"
+    },
+    {
+      "id": "d6_hobby_b",
+      "title": "朝顔の鉢",
+      "text": "鉢植えの手入れに凝り、朝顔の蕾が開く朝を楽しみに早起きする。花一輪で、一日の機嫌が決まる。",
+      "effects": {
+        "mind": 2
+      },
+      "minAge": 51,
+      "maxAge": 57,
+      "afterDecision": "d6_fifty",
+      "path": "hobby",
+      "chronicle": "鉢植えの手入れに、楽しみを見いだした。"
+    },
+    {
+      "id": "d6_toil_a",
+      "title": "請け仕事",
+      "text": "頼まれた仕事を断らず、夜の灯りの下で勘定を合わせる。寝る前に見る銭の数が、心の支えだった。",
+      "effects": {
+        "body": -1,
+        "wealth": 2
+      },
+      "minAge": 51,
+      "maxAge": 57,
+      "afterDecision": "d6_fifty",
+      "path": "toil",
+      "chronicle": "頼まれた仕事を断らず、稼ぎを重ねた。"
+    },
+    {
+      "id": "d6_toil_b",
+      "title": "書き入れ時",
+      "text": "忙しい季節、寝る間を削って働き、懐が少しだけふくらむ。肩の凝りと引き換えの、小さな喜び。",
+      "effects": {
+        "body": -1,
+        "wealth": 2
+      },
+      "minAge": 51,
+      "maxAge": 57,
+      "afterDecision": "d6_fifty",
+      "path": "toil",
+      "chronicle": "忙しい季節も休まず、稼ぎに励んだ。"
+    },
+    {
+      "id": "d7_health_a",
+      "title": "朝の散歩",
+      "text": "朝靄のなかをゆっくり歩き、顔なじみに会えば会釈を交わす。それだけで、一日の足が整う。",
+      "effects": {
+        "body": 1,
+        "bond": 1
+      },
+      "minAge": 59,
+      "maxAge": 79,
+      "afterDecision": "d7_fiftyeight",
+      "path": "health",
+      "chronicle": "朝の散歩を日課に、体をいたわった。"
+    },
+    {
+      "id": "d7_health_b",
+      "title": "粥と煎じ薬",
+      "text": "朝は粥、夕は薄味と決め、食べ過ぎを戒める。煎じ薬の苦さにも、すっかり慣れた。",
+      "effects": {
+        "body": 1
+      },
+      "minAge": 59,
+      "maxAge": 79,
+      "afterDecision": "d7_fiftyeight",
+      "path": "health",
+      "chronicle": "粥と薄味の食事を心がけ、養生に努めた。"
+    },
+    {
+      "id": "d7_work_a",
+      "title": "年季の入った手",
+      "text": "老いてなお手は覚えていて、頼まれ仕事を確かにこなす。「あの人に」と名指しされるのが、まんざらでもない。",
+      "effects": {
+        "wealth": 2
+      },
+      "minAge": 59,
+      "maxAge": 79,
+      "afterDecision": "d7_fiftyeight",
+      "path": "work",
+      "chronicle": "年を重ねても、頼まれ仕事を続けた。"
+    },
+    {
+      "id": "d7_work_b",
+      "title": "若い手を借りる",
+      "text": "重いところは若い者に任せ、勘どころだけを口で伝える。それでも日が暮れると、満足の吐息が出る。",
+      "effects": {
+        "bond": 1,
+        "wealth": 1
+      },
+      "minAge": 59,
+      "maxAge": 79,
+      "afterDecision": "d7_fiftyeight",
+      "path": "work",
+      "chronicle": "若い手を借りつつ、仕事を続けた。"
+    },
+    {
+      "id": "d7_charity_a",
+      "title": "冬の炊き出し",
+      "text": "実りの乏しい冬、寺の境内で炊き出しを手伝い、行き場のない人々に椀を渡す。湯気の向こうで、誰かが小さく頭を下げた。",
+      "effects": {
+        "bond": 2,
+        "wealth": -1
+      },
+      "minAge": 59,
+      "maxAge": 79,
+      "afterDecision": "d7_fiftyeight",
+      "path": "charity",
+      "chronicle": "炊き出しを手伝い、困っている人に施しをした。"
+    },
+    {
+      "id": "d7_charity_b",
+      "title": "橋の普請",
+      "text": "傷んだ橋の架け替え普請に、蓄えの中から寄付をし、自らも槌を持つ。新しい木の香りが、川風に混じった。",
+      "effects": {
+        "body": -1,
+        "bond": 2,
+        "wealth": -1
+      },
+      "minAge": 59,
+      "maxAge": 79,
+      "afterDecision": "d7_fiftyeight",
+      "path": "charity",
+      "chronicle": "橋の普請に寄付をし、自らも手を貸した。"
+    },
+    {
+      "id": "d7_charity_c",
+      "title": "米と薪を届ける",
+      "text": "病人のいる隣家へ、米と薪を届ける。荷を代わりに担ぎ、困りごとを聞く。助け合いの輪が、静かに広がっていった。",
+      "effects": {
+        "bond": 2,
+        "wealth": -1
+      },
+      "minAge": 59,
+      "maxAge": 79,
+      "afterDecision": "d7_fiftyeight",
+      "path": "charity",
+      "chronicle": "困っている隣家へ米や薪を届け、助け合った。"
+    },
+    {
+      "id": "d4_own_c",
+      "title": "仕入れの目利き",
+      "text": "朝いちばんに仕入れに出て、品を指で押し、匂いを嗅ぎ、値を切る。目利きが当たった日は、足取りが軽い。",
+      "effects": {
+        "wealth": 2
+      },
+      "minAge": 31,
+      "maxAge": 39,
+      "afterDecision": "d4_thirty",
+      "path": "own",
+      "chronicle": "朝の仕入れで目を養おうと努めた。"
+    },
+    {
+      "id": "d4_mutual_c",
+      "title": "仲間の祝いごと",
+      "text": "仲間の家の祝いごとに、手弁当で集まって支度を手伝う。誰かの笑い声が、いつも台所から聞こえていた。",
+      "effects": {
+        "bond": 2
+      },
+      "minAge": 31,
+      "maxAge": 39,
+      "afterDecision": "d4_thirty",
+      "path": "mutual",
+      "chronicle": "仲間の祝いごとを手伝い、縁を深めていった。"
+    },
+    {
+      "id": "d4_skill_c",
+      "title": "師を訪ねる",
+      "text": "若い頃の師を訪ね、腕を見てもらう。「まだまだだ」と言われて、不思議と嬉しかった。",
+      "effects": {
+        "mind": 2
+      },
+      "minAge": 31,
+      "maxAge": 39,
+      "afterDecision": "d4_thirty",
+      "path": "skill",
+      "chronicle": "かつての師を訪ね、技の道を歩み続けた。"
+    },
+    {
+      "id": "d5_pray_c",
+      "title": "お籠もり",
+      "text": "寺に一晩泊まり込み、静かな堂で夜明けを待つ。鐘の音が、胸の奥までゆっくりと沁みていく。",
+      "effects": {
+        "mind": 2
+      },
+      "minAge": 41,
+      "maxAge": 49,
+      "afterDecision": "d5_forty",
+      "path": "pray",
+      "chronicle": "寺にこもって夜を明かし、心を静めた。"
+    },
+    {
+      "id": "d5_rest_c",
+      "title": "薬湯と按摩",
+      "text": "按摩に凝りをほぐしてもらい、薬湯で足を温める。眠りの深い夜が、いくつも続いた。",
+      "effects": {
+        "body": 2,
+        "wealth": -1
+      },
+      "minAge": 41,
+      "maxAge": 49,
+      "afterDecision": "d5_forty",
+      "path": "rest",
+      "chronicle": "按摩や薬湯で、体をいたわる日を持った。"
+    },
+    {
+      "id": "d5_save_c",
+      "title": "帳面の見直し",
+      "text": "出入りを帳面に書き出し、使い道を一つずつ見直す。無駄が見えてくると、不思議と気が楽になる。",
+      "effects": {
+        "mind": 1,
+        "wealth": 1
+      },
+      "minAge": 41,
+      "maxAge": 49,
+      "afterDecision": "d5_forty",
+      "path": "save",
+      "chronicle": "帳面を見直して、暮らしの無駄を省いた。"
+    },
+    {
+      "id": "d6_teach_c",
+      "title": "一人立ち",
+      "text": "教えた若者が一人立ちしたと、挨拶に来る。礼を言われ、照れくさくて茶ばかり勧めた。",
+      "effects": {
+        "bond": 2
+      },
+      "minAge": 51,
+      "maxAge": 57,
+      "afterDecision": "d6_fifty",
+      "path": "teach",
+      "chronicle": "教えた若者の一人立ちを見届けた。"
+    },
+    {
+      "id": "d6_hobby_c",
+      "title": "紅葉狩り",
+      "text": "休みを取り、紅葉の山へ出かける。弁当を広げて見上げた空は、赤く透き通っていた。",
+      "effects": {
+        "body": 1,
+        "mind": 1
+      },
+      "minAge": 51,
+      "maxAge": 57,
+      "afterDecision": "d6_fifty",
+      "path": "hobby",
+      "chronicle": "休みを取って紅葉狩りに出かけた。"
+    },
+    {
+      "id": "d6_toil_c",
+      "title": "算盤を弾く夜",
+      "text": "月末の勘定を終えて算盤を置くと、指先がしびれていた。それでも、頬がゆるむ。",
+      "effects": {
+        "body": -1,
+        "wealth": 2
+      },
+      "minAge": 51,
+      "maxAge": 57,
+      "afterDecision": "d6_fifty",
+      "path": "toil",
+      "chronicle": "夜なべして勘定を合わせ、稼ぎを守ろうとした。"
+    },
+    {
+      "id": "d7_health_c",
+      "title": "日だまり",
+      "text": "戸口の日だまりに腰を下ろし、ぬくもりを背に受ける。うとうととまどろむ時間が心地よい。",
+      "effects": {
+        "body": 1
+      },
+      "minAge": 59,
+      "maxAge": 79,
+      "afterDecision": "d7_fiftyeight",
+      "path": "health",
+      "chronicle": "日だまりでまどろむ時間を大切にした。"
+    },
+    {
+      "id": "d7_work_c",
+      "title": "道具の世話",
+      "text": "長年使い込んだ道具に油を差し、柄の手あかを撫でる。道具も自分も、よく働いた。",
+      "effects": {
+        "mind": 1,
+        "wealth": 1
+      },
+      "minAge": 59,
+      "maxAge": 79,
+      "afterDecision": "d7_fiftyeight",
+      "path": "work",
+      "chronicle": "使い慣れた道具を手入れしながら、仕事を続けた。"
+    },
+    {
+      "id": "g_standing",
+      "title": "つかまり立ち",
+      "text": "つかまり立ちから、よちよちと数歩。母が思わず手を打って喜ぶ。",
+      "effects": {
+        "bond": 1
+      },
+      "minAge": 1,
+      "maxAge": 2
+    },
+    {
+      "id": "g_lullaby",
+      "title": "子守唄",
+      "text": "夜泣きの晩、背に揺られて子守唄を聞くうち、いつしか眠りに落ちる。",
+      "effects": {
+        "bond": 1
+      },
+      "minAge": 1,
+      "maxAge": 5
+    },
+    {
+      "id": "g_shoulder",
+      "title": "祭の肩車",
+      "text": "祭囃子の中、父の肩に乗って神輿を見送る。いつもより高いところから見る景色は、ずっと広い。",
+      "effects": {
+        "mind": 1
+      },
+      "minAge": 3,
+      "maxAge": 9
+    },
+    {
+      "id": "g_sekku",
+      "title": "節句の日",
+      "text": "節句の日、母がちまきや柏餅をこしらえてくれる。口いっぱいに頬張って、餡が頬に付いた。",
+      "effects": {
+        "bond": 1
+      },
+      "minAge": 3,
+      "maxAge": 12
+    },
+    {
+      "id": "g_ghost",
+      "title": "夏の怪談",
+      "text": "夏の夜、年かさの子が語る怪談に、震えながら布団へ潜り込む。翌朝には、誰もがけろりとしている。",
+      "effects": {
+        "mind": 1
+      },
+      "minAge": 4,
+      "maxAge": 12
+    },
+    {
+      "id": "g_hashika_child",
+      "title": "はしかの床",
+      "text": "はしかが近所に広がり、熱にうなされて幾日も床を離れられない。母が額の手拭いを替え続ける。",
+      "effects": {
+        "body": -2
+      },
+      "minAge": 3,
+      "maxAge": 14,
+      "deathRisk": 0.012,
+      "deathCause": "epidemic",
+      "chronicle": "幼いころ、はしかの流行った年があった。"
+    },
+    {
+      "id": "g_pox",
+      "title": "疱瘡の騒ぎ",
+      "text": "疱瘡が近所に出て、戸口に赤い御札が貼られる。家中が息を詰めて、幾日も静かに過ごす。",
+      "effects": {
+        "body": -1
+      },
+      "minAge": 2,
+      "maxAge": 12,
+      "deathRisk": 0.01,
+      "deathCause": "epidemic",
+      "chronicle": "幼いころ、疱瘡の騒ぎに息をひそめた年があった。"
+    },
+    {
+      "id": "g_fever_child",
+      "title": "夜中の熱",
+      "text": "夜中に高い熱が出て、一晩じゅう母が枕元に付き添う。夜明けの鶏の声が、やけに遠く聞こえる。",
+      "effects": {
+        "body": -1,
+        "bond": 1
+      },
+      "minAge": 4,
+      "maxAge": 14,
+      "deathRisk": 0.012,
+      "deathCause": "illness",
+      "chronicle": "幼いころ、高い熱を出して床についた年があった。"
+    },
+    {
+      "id": "g_cherry",
+      "title": "花見の日",
+      "text": "桜の頃、重箱を提げて川端へ出る。花びらが重箱の隅に舞い込み、笑い声が上がる。",
+      "effects": {},
+      "minAge": 5,
+      "maxAge": 99
+    },
+    {
+      "id": "g_bon",
+      "title": "盆の迎え火",
+      "text": "盆の夕べ、戸口で迎え火を焚く。亡き人を思い、細い煙の行方を目で追う。",
+      "effects": {},
+      "minAge": 3,
+      "maxAge": 99
+    },
+    {
+      "id": "g_cold",
+      "title": "風邪をひく",
+      "text": "冷たい風に吹かれて熱を出し、煎じ薬を飲んで数日、静かに床につく。",
+      "effects": {
+        "body": -1
+      },
+      "minAge": 1,
+      "maxAge": 99
+    },
+    {
+      "id": "g_mochi",
+      "title": "餅つき",
+      "text": "師走、近所が集まって餅をつく。杵の音が路地に響き、つきたての餅を分け合う。",
+      "effects": {
+        "body": 1
+      },
+      "minAge": 3,
+      "maxAge": 99
+    },
+    {
+      "id": "g_moon",
+      "title": "十五夜",
+      "text": "十五夜、団子と芒を軒先に供えて月を仰ぐ。雲間から顔を出した月に、誰ともなく声が上がる。",
+      "effects": {},
+      "minAge": 4,
+      "maxAge": 99
+    },
+    {
+      "id": "g_dusk",
+      "title": "夕涼み",
+      "text": "蒸し暑い夜、縁台に出て団扇を使い、近所の者と他愛ない話をして涼む。",
+      "effects": {},
+      "minAge": 3,
+      "maxAge": 99
+    },
+    {
+      "id": "g_stall",
+      "title": "縁日の灯り",
+      "text": "縁日の灯りの下、露店を冷やかして歩く。何も買わずとも、胸がはずむ。",
+      "effects": {},
+      "minAge": 3,
+      "maxAge": 99
+    },
+    {
+      "id": "g_soot",
+      "title": "煤払い",
+      "text": "師走の煤払いで、家じゅうの埃を払って雑巾をかける。終わる頃には、部屋が少し明るくなった気がする。",
+      "effects": {
+        "body": 1
+      },
+      "minAge": 5,
+      "maxAge": 99
+    },
+    {
+      "id": "g_shrine",
+      "title": "恵方参り",
+      "text": "年の初め、その年の恵方にあたる社に参る。手を合わせると、背筋がすっと伸びる。",
+      "effects": {
+        "mind": 1
+      },
+      "minAge": 5,
+      "maxAge": 99
+    },
+    {
+      "id": "g_rain",
+      "title": "雨の一日",
+      "text": "一日じゅう雨が降り、軒先から落ちる雫の音を聞きながら、のんびりと過ごす。",
+      "effects": {
+        "body": 1
+      },
+      "minAge": 3,
+      "maxAge": 99
+    },
+    {
+      "id": "g_peddler",
+      "title": "旅の薬売り",
+      "text": "遠方から来た薬売りに、諸国の珍しい風聞を聞かせてもらう。",
+      "effects": {
+        "mind": 1
+      },
+      "minAge": 6,
+      "maxAge": 99
+    },
+    {
+      "id": "g_wedding",
+      "title": "祝言に招かれる",
+      "text": "近所の祝言に招かれ、酒と煮しめの膳を囲む。高砂の謡に、座が温かくなる。",
+      "effects": {
+        "bond": 1
+      },
+      "minAge": 16,
+      "maxAge": 99,
+      "chronicle": "近所の祝言に招かれ、祝いの席を共にした。"
+    },
+    {
+      "id": "g_funeral",
+      "title": "弔いの手伝い",
+      "text": "近所に不幸があり、通夜の支度を手伝う。人の世の儚さを思いながら、線香の煙を見つめた。",
+      "effects": {
+        "bond": 1
+      },
+      "minAge": 18,
+      "maxAge": 99,
+      "chronicle": "近所の弔いを手伝い、人の世の儚さを思った。"
+    },
+    {
+      "id": "g_friend",
+      "title": "旧友との再会",
+      "text": "長らく便りの途絶えていた幼なじみと、道でばったり出会う。立ち話が、日の暮れまで続いた。",
+      "effects": {
+        "bond": 1
+      },
+      "minAge": 20,
+      "maxAge": 99,
+      "chronicle": "幼なじみと再会し、昔話に花を咲かせた。"
+    },
+    {
+      "id": "g_small_gain",
+      "title": "ささやかな実り",
+      "text": "日頃の丁寧な仕事が見込まれ、思いがけない礼と心づけをもらう。",
+      "effects": {
+        "wealth": 1
+      },
+      "minAge": 15,
+      "maxAge": 99
+    },
+    {
+      "id": "g_roof",
+      "title": "雨漏り",
+      "text": "梅雨に入って雨漏りが始まり、屋根に上って継ぎをあてる。直し終えた夜の雨音は、いつもより優しい。",
+      "effects": {
+        "wealth": -1
+      },
+      "minAge": 18,
+      "maxAge": 99
+    },
+    {
+      "id": "g_rice_up",
+      "title": "米の値が上がる",
+      "text": "米の値が上がり、膳の汁がいつもより薄くなる。誰もが財布の紐を締め直す。",
+      "effects": {
+        "wealth": -1
+      },
+      "minAge": 16,
+      "maxAge": 99
+    },
+    {
+      "id": "g_firewatch",
+      "title": "夜回り",
+      "text": "拍子木を打ちながら、夜の道を回る。「火の用心」の声が、冷たい空気に響いた。",
+      "effects": {
+        "body": 1
+      },
+      "minAge": 18,
+      "maxAge": 70
+    },
+    {
+      "id": "g_tooth",
+      "title": "歯の痛み",
+      "text": "奥歯が疼いて眠れず、頬を腫らして過ごす。ようやく痛みが引いた朝の味噌汁が、しみた。",
+      "effects": {
+        "body": -1
+      },
+      "minAge": 20,
+      "maxAge": 99
+    },
+    {
+      "id": "g_well",
+      "title": "朝の水汲み",
+      "text": "冷たい井戸水で顔を洗い、桶を提げて水を運ぶ。体の芯まで、すっかり目が覚める。",
+      "effects": {
+        "body": 1
+      },
+      "minAge": 6,
+      "maxAge": 99
+    },
+    {
+      "id": "g_snow",
+      "title": "雪かき",
+      "text": "雪の朝、近所総出で雪をかく。汗ばんだ背に冷たい風が当たり、白い息が弾む。",
+      "effects": {
+        "body": 1
+      },
+      "minAge": 3,
+      "maxAge": 99
+    },
+    {
+      "id": "g_walk",
+      "title": "遠出",
+      "text": "用足しで半日歩き通し、足は棒のようになる。それでも、帰りに見た夕焼けが忘れられない。",
+      "effects": {
+        "body": 1
+      },
+      "minAge": 10,
+      "maxAge": 99
+    },
+    {
+      "id": "g_back",
+      "title": "腰を痛める",
+      "text": "重い物を持ち上げた拍子に腰を痛め、数日、這うようにして過ごす。",
+      "effects": {
+        "body": -1
+      },
+      "minAge": 25,
+      "maxAge": 99
+    },
+    {
+      "id": "g_extra_work",
+      "title": "思わぬ稼ぎ",
+      "text": "急に人手の要る日に声がかかり、一日だけ割のよい仕事にありつく。帰りに買った団子が、いつもより甘い。",
+      "effects": {
+        "wealth": 1
+      },
+      "minAge": 15,
+      "maxAge": 99
+    },
+    {
+      "id": "g_thrift",
+      "title": "倹約の知恵",
+      "text": "古い着物を仕立て直し、残り物で煮物をこしらえる。年寄りの知恵に、つくづく感心する。",
+      "effects": {
+        "wealth": 1
+      },
+      "minAge": 10,
+      "maxAge": 99
+    },
+    {
+      "id": "g_bargain",
+      "title": "掘り出し物",
+      "text": "市で良い品を思いがけず安く手に入れ、ほくほくして帰る。家の者に自慢したくて、足が速まる。",
+      "effects": {
+        "wealth": 1
+      },
+      "minAge": 12,
+      "maxAge": 99
+    },
+    {
+      "id": "g_debt",
+      "title": "借りた銭を返す",
+      "text": "借りていた銭を返しに行き、帳面から一行が消える。懐は軽くなったが、肩の荷もおりた。",
+      "effects": {
+        "mind": 1,
+        "wealth": -1
+      },
+      "minAge": 20,
+      "maxAge": 99
+    },
+    {
+      "id": "g_quarrel",
+      "title": "近所との行き違い",
+      "text": "些細なことで近所と言い合いになり、しばらく口を利かなくなる。顔を合わせるたび、お互いに目をそらした。",
+      "effects": {
+        "bond": -1
+      },
+      "minAge": 18,
+      "maxAge": 99
+    },
+    {
+      "id": "g_worry",
+      "title": "眠れぬ夜",
+      "text": "夜中にふと目が覚め、先々の暮らしを思って眠れなくなる。鶏が鳴くまで、天井の染みを数えて過ごした。",
+      "effects": {
+        "mind": -1
+      },
+      "minAge": 20,
+      "maxAge": 99
+    },
+    {
+      "id": "g_tip",
+      "title": "心づけ",
+      "text": "働きぶりを見ていた客から、思わぬ心づけをもらう。袖の中でちゃりんと鳴る音が、嬉しい。",
+      "effects": {
+        "wealth": 1
+      },
+      "minAge": 16,
+      "maxAge": 99
+    },
+    {
+      "id": "g_household",
+      "title": "家計のやり繰り",
+      "text": "月末、帳面を前に唸りながら、やり繰りの算段を立てる。何とか収まった夜は、茶が旨い。",
+      "effects": {
+        "wealth": 1
+      },
+      "minAge": 18,
+      "maxAge": 99
+    },
+    {
+      "id": "g_stretch",
+      "title": "朝の伸び",
+      "text": "朝、戸口に出て大きく伸びをし、冷たい空気を胸いっぱいに吸い込む。体がほどけていくのが分かる。",
+      "effects": {
+        "body": 1
+      },
+      "minAge": 8,
+      "maxAge": 99
+    },
+    {
+      "id": "g_swim",
+      "title": "水遊び",
+      "text": "夏の暑い日、川や堀で泳ぐ。陽に焼けた背中がひりひりして、夜は布団に腹ばいになって眠った。",
+      "effects": {
+        "body": 1
+      },
+      "minAge": 4,
+      "maxAge": 40
+    },
+    {
+      "id": "g_mikoshi",
+      "title": "神輿の担ぎ手",
+      "text": "祭りの日、神輿の担ぎ手に加わる。肩に食い込む重みが、汗とともに誇らしさに変わっていく。",
+      "effects": {
+        "body": 1
+      },
+      "minAge": 16,
+      "maxAge": 45
+    },
+    {
+      "id": "g_bath",
+      "title": "湯屋の一番風呂",
+      "text": "仕事を終えて湯屋に走り、手足をのばして湯に浸かる。一日の疲れが、湯気とともに溶けていく。",
+      "effects": {
+        "body": 1
+      },
+      "minAge": 10,
+      "maxAge": 99
+    },
+    {
+      "id": "g_nyd",
+      "title": "正月の年玉",
+      "text": "正月、親戚から小さな年玉をもらい、握りしめて菓子屋へ走る。何を買うか、道々考えた。",
+      "effects": {
+        "wealth": 1
+      },
+      "minAge": 3,
+      "maxAge": 14
+    },
+    {
+      "id": "g_big_illness",
+      "title": "長患い",
+      "text": "季節の変わり目に高い熱が続き、床から起き上がれなくなる。薬代がかさみ、家の者が交代で看病する。",
+      "effects": {
+        "body": -3,
+        "wealth": -1
+      },
+      "minAge": 16,
+      "maxAge": 70,
+      "deathRisk": 0.015,
+      "deathCause": "illness",
+      "chronicle": "高い熱が続き、床から起き上がれなくなった年があった。"
+    },
+    {
+      "id": "g_fire_near",
+      "title": "近くの火事",
+      "text": "夜半に近所から火の手が上がり、半鐘が打ち鳴らされる。人々が荷を抱えて右往左往する。風向きひとつで運命が分かれる夜だった。",
+      "effects": {
+        "wealth": -1
+      },
+      "minAge": 15,
+      "maxAge": 70,
+      "deathRisk": 0.01,
+      "deathCause": "accident",
+      "chronicle": "近所で火事のあった年があった。"
+    },
+    {
+      "id": "g_scaffold",
+      "title": "足場の軋み",
+      "text": "屋根の普請の最中、足場が軋む音がして息を呑む。下で見上げる人々の顔が、みな青ざめていた。",
+      "effects": {},
+      "minAge": 18,
+      "maxAge": 65,
+      "deathRisk": 0.01,
+      "deathCause": "accident",
+      "chronicle": "高い所の普請で、足場の軋みに肝を冷やした年があった。"
+    },
+    {
+      "id": "g_pass",
+      "title": "峠の雨",
+      "text": "旅の途中、峠で急な雨に降られ、ぬかるんだ道に足を取られる。谷から吹き上げる風が、笠を鳴らした。",
+      "effects": {},
+      "minAge": 18,
+      "maxAge": 65,
+      "deathRisk": 0.008,
+      "deathCause": "accident",
+      "chronicle": "旅の途中、峠の雨に難儀した年があった。"
+    },
+    {
+      "id": "g_bad_harvest",
+      "title": "凶作の年",
+      "text": "冷夏で作物が実らず、米の値が跳ね上がる。粥をすすって、つましく冬を迎える。",
+      "effects": {
+        "body": -1,
+        "wealth": -1
+      },
+      "minAge": 15,
+      "maxAge": 70,
+      "deathRisk": 0.004,
+      "deathCause": "famine",
+      "chronicle": "凶作に見舞われた年があった。"
+    },
+    {
+      "id": "g_swallow",
+      "title": "燕の巣",
+      "text": "軒先に燕が巣をかけ、雛の声が賑やかに響く。巣立ちの朝、誰もが空を見上げた。",
+      "effects": {
+        "mind": 1
+      },
+      "minAge": 3,
+      "maxAge": 99
+    },
+    {
+      "id": "g_typhoon",
+      "title": "野分の夜",
+      "text": "野分の夜、戸板を押さえて風が過ぎるのを待つ。朝には、近所じゅうで落ちた瓦を拾い集めた。",
+      "effects": {
+        "bond": 1,
+        "wealth": -1
+      },
+      "minAge": 6,
+      "maxAge": 99
+    },
+    {
+      "id": "g_firefly",
+      "title": "蛍狩り",
+      "text": "夏の宵、川べりで蛍を追う。袖に止まった小さな光が、息をするように明滅した。",
+      "effects": {
+        "mind": 1
+      },
+      "minAge": 3,
+      "maxAge": 99
+    },
+    {
+      "id": "g_letter",
+      "title": "遠くからの便り",
+      "text": "遠くの身内から便りが届く。代筆の文字は拙いが、無事を知らせる言葉に胸が温かくなる。",
+      "effects": {
+        "bond": 1
+      },
+      "minAge": 10,
+      "maxAge": 99
+    },
+    {
+      "id": "g_firewood",
+      "title": "薪割り",
+      "text": "薪を割る音が、朝の路地に小気味よく響く。積み上がる薪の山に、冬への備えができていく。",
+      "effects": {
+        "body": 1
+      },
+      "minAge": 10,
+      "maxAge": 80
+    },
+    {
+      "id": "g_pawn",
+      "title": "質屋通い",
+      "text": "月末の足しにと、晴れ着を質に入れる。蔵の闇に消える包みを見送る背中が、少し小さい。",
+      "effects": {
+        "wealth": -1
+      },
+      "minAge": 18,
+      "maxAge": 99
+    },
+    {
+      "id": "g_lend",
+      "title": "貸し借り",
+      "text": "隣から米を借り、後日、少し多めにして返す。「お互いさま」の一言が、ありがたい。",
+      "effects": {
+        "bond": 1
+      },
+      "minAge": 15,
+      "maxAge": 99
+    },
+    {
+      "id": "g_dream",
+      "title": "初夢",
+      "text": "正月二日の夜、見た初夢が気になり、枕の下の宝船の絵を何度も見直す。",
+      "effects": {
+        "mind": 1
+      },
+      "minAge": 5,
+      "maxAge": 99
+    },
+    {
+      "id": "g_windbell",
+      "title": "風鈴売り",
+      "text": "夏の昼下がり、風鈴売りの声が通る。涼しげな音に、暑さがほんの少し和らぐ。",
+      "effects": {},
+      "minAge": 3,
+      "maxAge": 99
+    },
+    {
+      "id": "k_cotton",
+      "title": "綿の取り入れ",
+      "text": "白い綿花が畑いちめんにはじけ、家族総出で摘み取る。指先が綿の脂で、しっとりと柔らかくなる。",
+      "effects": {
+        "wealth": 1
+      },
+      "minAge": 15,
+      "maxAge": 70,
+      "landId": "kawachi",
+      "chronicle": "綿の取り入れに精を出す年を重ねた。"
+    },
+    {
+      "id": "k_rapeseed",
+      "title": "菜種の花",
+      "text": "春、菜種の花が野を黄色に染める。その油は大坂へ運ばれて、町の灯りになるという。",
+      "effects": {},
+      "minAge": 3,
+      "maxAge": 99,
+      "landId": "kawachi"
+    },
+    {
+      "id": "k_bank",
+      "title": "堤の普請",
+      "text": "長雨に備え、村じゅうが鍬と籠を持って堤の補強に集まる。土を運ぶ掛け声が、川面に響いた。",
+      "effects": {
+        "bond": 1
+      },
+      "minAge": 16,
+      "maxAge": 60,
+      "landId": "kawachi",
+      "chronicle": "村の人々と堤の普請に汗を流した。"
+    },
+    {
+      "id": "k_sumo",
+      "title": "奉納相撲",
+      "text": "鎮守の杜で奉納相撲が開かれ、力自慢が土俵で組み合う。村じゅうの歓声が、秋空に昇った。",
+      "effects": {
+        "mind": 1
+      },
+      "minAge": 4,
+      "maxAge": 99,
+      "landId": "kawachi"
+    },
+    {
+      "id": "k_water",
+      "title": "水争い",
+      "text": "日照りの夏、用水の取り分をめぐって隣村と言い合いになる。寄合は夜更けまで続いた。",
+      "effects": {
+        "bond": -1
+      },
+      "minAge": 20,
+      "maxAge": 65,
+      "landId": "kawachi",
+      "chronicle": "水をめぐる村の争いに巻き込まれた年があった。"
+    },
+    {
+      "id": "k_flood",
+      "title": "大和川の氾濫",
+      "text": "長雨のあと、大和川が堤を越える。夜通し高い所へ避難し、夜が明けても、水はなかなか引かなかった。",
+      "effects": {
+        "body": -1,
+        "wealth": -1
+      },
+      "minAge": 15,
+      "maxAge": 70,
+      "landId": "kawachi",
+      "deathRisk": 0.012,
+      "deathCause": "accident",
+      "chronicle": "大和川の氾濫に見舞われた年があった。"
+    },
+    {
+      "id": "o_rice",
+      "title": "米市場の賑わい",
+      "text": "堂島の米市場で、威勢のよい声が飛び交う。相場の波を見極めた者だけが、帰りに銭袋を重くしている。",
+      "effects": {
+        "wealth": 1
+      },
+      "minAge": 18,
+      "maxAge": 65,
+      "landId": "osaka",
+      "chronicle": "堂島の米市場の熱気に触れた。"
+    },
+    {
+      "id": "o_tenjin",
+      "title": "天神祭の船渡御",
+      "text": "夏、川面を行き交う篝火の船と、鳴り響く囃子。町じゅうが涼を求めて堤に出て、夜更けまで賑わう。",
+      "effects": {
+        "bond": 1
+      },
+      "minAge": 3,
+      "maxAge": 99,
+      "landId": "osaka"
+    },
+    {
+      "id": "o_theatre",
+      "title": "道頓堀の芝居",
+      "text": "道頓堀の芝居小屋で、看板役者の見得に息を呑む。幕が下りても、しばらく席を立てなかった。",
+      "effects": {
+        "mind": 1
+      },
+      "minAge": 8,
+      "maxAge": 99,
+      "landId": "osaka",
+      "chronicle": "道頓堀の芝居に魅せられた。"
+    },
+    {
+      "id": "o_ebisu",
+      "title": "十日戎",
+      "text": "十日戎の日、福笹を買い求める人波が神社に押し寄せる。「商売繁盛で笹持って来い」の声が、あちこちで弾ける。",
+      "effects": {
+        "wealth": 1
+      },
+      "minAge": 5,
+      "maxAge": 99,
+      "landId": "osaka"
+    },
+    {
+      "id": "o_bridge",
+      "title": "橋の夕風",
+      "text": "八百八橋のひとつに立ち、堀川を渡る風に吹かれる。橋の下を、荷船がゆっくり抜けていく。",
+      "effects": {},
+      "minAge": 3,
+      "maxAge": 99,
+      "landId": "osaka"
+    },
+    {
+      "id": "o_cargo",
+      "title": "荷揚げの事故",
+      "text": "荷船から積み荷を担ぎ降ろす最中、縄が緩んで荷が大きく傾く。周りの者が一斉に声を上げた。",
+      "effects": {
+        "body": -1
+      },
+      "minAge": 16,
+      "maxAge": 60,
+      "landId": "osaka",
+      "deathRisk": 0.012,
+      "deathCause": "accident",
+      "chronicle": "荷揚げの現場で、荷が傾く場面に居合わせた年があった。"
+    },
+    {
+      "id": "e_fireworks",
+      "title": "両国の花火",
+      "text": "大川の夜空に大輪の花火が咲き乱れ、「たまや」「かぎや」の声が響く。",
+      "effects": {
+        "mind": 1
+      },
+      "minAge": 3,
+      "maxAge": 99,
+      "landId": "edo"
+    },
+    {
+      "id": "e_bucket",
+      "title": "火事場の手伝い",
+      "text": "近所の火事に、長屋の者と手桶を手に水を運ぶ。延焼を食い止めた朝、皆の顔は煤で真っ黒だった。",
+      "effects": {
+        "bond": 1
+      },
+      "minAge": 16,
+      "maxAge": 60,
+      "landId": "edo",
+      "chronicle": "火事のあと、長屋の者と力を合わせた。"
+    },
+    {
+      "id": "e_hanami",
+      "title": "長屋の花見",
+      "text": "桜の頃、長屋の者らと重箱を持ち寄って、井戸端でささやかな花見。いちばん小さな子が、団子を握りしめて離さない。",
+      "effects": {},
+      "minAge": 3,
+      "maxAge": 99,
+      "landId": "edo"
+    },
+    {
+      "id": "e_fire_night",
+      "title": "火事の夜",
+      "text": "「火事だ」の声に飛び起きると、北風に乗って火の粉が降ってくる。荷車に荷を積み、川端を目指す人波に混じる。",
+      "effects": {
+        "wealth": -1
+      },
+      "minAge": 15,
+      "maxAge": 70,
+      "landId": "edo",
+      "deathRisk": 0.012,
+      "deathCause": "accident",
+      "chronicle": "江戸の町で、火事の夜を迎えた年があった。"
+    },
+    {
+      "id": "e_bonito",
+      "title": "初鰹",
+      "text": "初夏、初鰹が魚河岸に並び、高いと知りつつ財布を叩いて買う。見栄と食い気が、財布の紐に勝った。",
+      "effects": {
+        "bond": 1,
+        "wealth": -1
+      },
+      "minAge": 16,
+      "maxAge": 99,
+      "landId": "edo"
+    },
+    {
+      "id": "e_sanno",
+      "title": "祭の山車",
+      "text": "祭の日、山車と神輿が町を練り歩き、沿道は人で溢れる。誰の顔にも、晴れがましい笑みが浮かんでいる。",
+      "effects": {},
+      "minAge": 5,
+      "maxAge": 99,
+      "landId": "edo"
+    },
+    {
+      "id": "e_vendor",
+      "title": "朝の売り声",
+      "text": "朝の路地に、「あさり、しじみ」の売り声が響く。その声で、一日が始まる。",
+      "effects": {},
+      "minAge": 3,
+      "maxAge": 99,
+      "landId": "edo"
+    }
+  ],
+  "endings": [
+    {
+      "id": "end_child",
+      "kind": "early",
+      "causes": [
+        "illness",
+        "famine",
+        "epidemic",
+        "accident"
+      ],
+      "maxAge": 14,
+      "name": "幼い日に旅立った子",
+      "text": "まだ子どもの身で、この世を去った。駆け回った路地も、遊んだ川端も、いつもと変わらずそこにある。家の者は、小さな草履を、しばらく戸口に残しておいた。",
+      "chronicle": "幼いうちに、この世を去った。小さな草履が、いつまでも戸口に残された。"
+    },
+    {
+      "id": "end_early_sick",
+      "kind": "early",
+      "causes": [
+        "illness"
+      ],
+      "minAge": 15,
+      "name": "病に伏した、短い一生",
+      "text": "寿命を待たずに、病の床についた。枕元には代わる代わる人が座り、煎じ薬の湯気が絶えなかった。長くはなかったが、確かにここに生きた人だった。",
+      "chronicle": "病を得て、寿命を待たずにこの世を去った。"
+    },
+    {
+      "id": "end_early_hard",
+      "kind": "early",
+      "causes": [
+        "famine",
+        "epidemic"
+      ],
+      "minAge": 15,
+      "name": "世の災いに倒れた一生",
+      "text": "飢えや流行り病が世を覆った年に、静かに息を引き取った。誰のせいでもなく、ただ時代がそうだった。名は残らなくとも、悼む声は路地の奥まで届いた。",
+      "chronicle": "世の災いの年に、寿命を待たずこの世を去った。"
+    },
+    {
+      "id": "end_early_accident",
+      "kind": "early",
+      "causes": [
+        "accident"
+      ],
+      "minAge": 15,
+      "name": "不意の災いに遭った一生",
+      "text": "あまりに突然のことだった。昨日と同じ朝が来ると、誰もが思っていた。残された者は涙をぬぐい、その人の笑い声や口癖を、折にふれて語り合った。",
+      "chronicle": "不意の災難に遭い、寿命を待たずにこの世を去った。"
+    },
+    {
+      "id": "end_humble",
+      "kind": "humble",
+      "name": "名もなき平穏な一生",
+      "text": "天下を動かすことも、蔵を満たすこともなかった。それでも朝に起き、夕べに眠り、四季の移ろいに目を細めて暮らした。名は誰の記憶にも長くは残らないが、その一日一日は、確かに満ち足りていた。",
+      "chronicle": "名を残すことなく、ありふれた日々を重ねて、一生を終えた。"
+    },
+    {
+      "id": "end_wealth_bond",
+      "kind": "natural",
+      "when": {
+        "top": "wealth",
+        "second": "bond"
+      },
+      "name": "身代を築き、人にも慕われた一生",
+      "text": "こつこつと稼いだ銭は、いつの間にか蔵を満たしていた。けれど人々が覚えているのは、金勘定の話ではない。困った時に戸を叩けば、黙って茶を出してくれた人だった。",
+      "chronicle": "倹約と働きを重ねて身代を築き、周りの人にも頼りにされた。"
+    },
+    {
+      "id": "end_wealth_body",
+      "kind": "natural",
+      "when": {
+        "top": "wealth",
+        "second": "body"
+      },
+      "name": "働き抜いて暮らしを支えた一生",
+      "text": "手足を動かすことを厭わず、日に焼け、汗にまみれて働いた。その稼ぎは家族の暮らしを支え、いつしか誰からも「あの人は働き者だ」と言われるようになっていた。",
+      "chronicle": "手足を惜しまず働いて、暮らしを支え続けた。"
+    },
+    {
+      "id": "end_wealth",
+      "kind": "natural",
+      "when": {
+        "top": "wealth"
+      },
+      "name": "堅実に身代を築いた一生",
+      "text": "朝は誰より早く、夜は誰より遅く、帳面を睨んで暮らした。贅沢を知らず、無駄を嫌い、気づけば家は揺るがぬものになっていた。残された者は、その背中に手を合わせた。",
+      "chronicle": "無駄を嫌い、堅実に暮らして、家の土台を築いた。"
+    },
+    {
+      "id": "end_bond_mind",
+      "kind": "natural",
+      "when": {
+        "top": "bond",
+        "second": "mind"
+      },
+      "name": "人と語らい、学びを分かち合った一生",
+      "text": "人の輪のなかで笑い、時には筆を執って便りをしたためた。話し好きで聞き上手、いつも誰かがその周りに集まっていた。別れの日、座敷に入りきれぬほどの人が、顔を見に来た。",
+      "chronicle": "人と語らい、学んだことを分かち合って暮らした。"
+    },
+    {
+      "id": "end_bond",
+      "kind": "natural",
+      "when": {
+        "top": "bond"
+      },
+      "name": "人の縁に生きた一生",
+      "text": "頼まれれば嫌とは言えず、気づけば縁の真ん中に立っていた。喧嘩の仲裁も、祝いの世話も、すべて自分の暮らしの一部だった。野辺の送りには、長い列ができた。",
+      "chronicle": "頼まれごとを断らず、人の縁のなかで暮らした。"
+    },
+    {
+      "id": "end_mind_body",
+      "kind": "natural",
+      "when": {
+        "top": "mind",
+        "second": "body"
+      },
+      "name": "学びを楽しみ、日々をいたわった一生",
+      "text": "書を読み、散歩をし、また書を読んだ。急ぐことなく、体も頭もいたわるように暮らした日々。残された書付の端には、その日の天気と、小さな感想が几帳面に記されていた。",
+      "chronicle": "学ぶことを楽しみ、日々を丁寧に暮らした。"
+    },
+    {
+      "id": "end_mind",
+      "kind": "natural",
+      "when": {
+        "top": "mind"
+      },
+      "name": "心の豊かさを選んだ一生",
+      "text": "財を成したわけではない。けれど季節の句を詠み、読み古した本を開き、夕焼けの色に足を止める日々があった。それは何にも代えがたい、その人だけの暮らしだった。",
+      "chronicle": "句や書物を友に、心の豊かさを大切にして暮らした。"
+    },
+    {
+      "id": "end_body",
+      "kind": "natural",
+      "name": "身ひとつで歩き通した一生",
+      "text": "頼れるのは、自分の足と腕ひとつ。山も谷も、歩いて越えてきた。口数は少なかったが、その働きぶりは、どんな言葉よりも雄弁にその人を語っていた。",
+      "chronicle": "身ひとつで道を切り開き、黙々と歩き通した。"
+    }
+  ],
+  "titles": {
+    "end_child": {
+      "kawachi": "村の土に還った幼い人",
+      "osaka": "町の片隅に眠る幼い人",
+      "edo": "路地に小さな足音を残した子"
+    },
+    "end_early_sick": {
+      "kawachi": "病の床についた村人",
+      "osaka": "病の床についた町人",
+      "edo": "病の床についた江戸の人"
+    },
+    "end_early_hard": {
+      "kawachi": "凶作の年を生きた村人",
+      "osaka": "世の荒れた年を生きた町人",
+      "edo": "災いの年を生きた江戸の人"
+    },
+    "end_early_accident": {
+      "kawachi": "不意の災難に遭った村人",
+      "osaka": "不意の災難に遭った町人",
+      "edo": "不意の災難に遭った江戸の人"
+    },
+    "end_humble": {
+      "kawachi": "土のそばで暮らした名もなき人",
+      "osaka": "町の隅で暮らした名もなき人",
+      "edo": "路地の奥で暮らした名もなき人"
+    },
+    "end_wealth_bond": {
+      "kawachi": "村の頼れる旦那",
+      "osaka": "のれんと人情の旦那",
+      "edo": "下町の気前のいい親方"
+    },
+    "end_wealth": {
+      "kawachi": "蔵を守った村の倹約家",
+      "osaka": "算盤ひと筋の商人",
+      "edo": "宵越しの銭を貯めた変わり者"
+    },
+    "end_bond_mind": {
+      "kawachi": "寄合の語り部",
+      "osaka": "話上手の町人",
+      "edo": "井戸端の物知り"
+    },
+    "end_bond": {
+      "kawachi": "村の世話役",
+      "osaka": "町内の顔役",
+      "edo": "長屋の世話焼き"
+    },
+    "end_mind_body": {
+      "kawachi": "朝の散歩を欠かさぬ読書人",
+      "osaka": "本と散歩の隠居",
+      "edo": "湯屋の碁仲間"
+    },
+    "end_mind": {
+      "kawachi": "夜なべに句を詠む人",
+      "osaka": "芝居と書物に親しんだ人",
+      "edo": "俳諧好きの長屋住まい"
+    },
+    "end_wealth_body": {
+      "kawachi": "鍬を握り続けた働き者",
+      "osaka": "荷を担ぎ続けた働き者",
+      "edo": "腕ひとつの職人"
+    },
+    "end_body": {
+      "kawachi": "山も谷も越えた村人",
+      "osaka": "身ひとつの町人",
+      "edo": "足腰自慢の江戸っ子"
+    }
+  }
+}
